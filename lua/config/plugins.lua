@@ -76,6 +76,17 @@ return {
 		opts = {}
 	},
 	{
+		"neovim/nvim-lspconfig"
+	},
+	{
+		"mason-org/mason-lspconfig.nvim",
+		opts = {},
+		dependencies = {
+			"mason-org/mason.nvim",
+			"neovim/nvim-lspconfig",
+		},
+	},
+	{
 		"ibhagwan/fzf-lua",
 		lazy = false,
 		dependencies = { "nvim-tree/nvim-web-devicons" },
