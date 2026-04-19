@@ -1,4 +1,5 @@
 require("config.settings")
 require("config.plugins")
+require("config.lsp")
 require("config.keybinds")
 require("config.autocmd")
